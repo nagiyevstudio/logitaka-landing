@@ -14,6 +14,7 @@
 .vscode/
 .idea/
 *.code-workspace
+research/
 
 # FTP deploy state
 .ftp-deploy-sync-state.json

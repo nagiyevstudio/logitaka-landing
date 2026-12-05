@@ -1,0 +1,56 @@
+{
+ "consulting": {
+  "sub": "consulting",
+  "ok": false,
+  "entries": [],
+  "err": "old.reddit.com: HTTPError: HTTP Error 403: Blocked"
+ },
+ "msp": {
+  "sub": "msp",
+  "ok": false,
+  "entries": [],
+  "err": "old.reddit.com: HTTPError: HTTP Error 403: Blocked"
+ },
+ "agency": {
+  "sub": "agency",
+  "ok": false,
+  "entries": [],
+  "err": "old.reddit.com: HTTPError: HTTP Error 403: Blocked"
+ },
+ "freelance": {
+  "sub": "freelance",
+  "ok": false,
+  "entries": [],
+  "err": "old.reddit.com: HTTPError: HTTP Error 403: Blocked"
+ },
+ "productivity": {
+  "sub": "productivity",
+  "ok": false,
+  "entries": [],
+  "err": "old.reddit.com: HTTPError: HTTP Error 403: Blocked"
+ },
+ "Notion": {
+  "sub": "Notion",
+  "ok": false,
+  "entries": [],
+  "err": "old.reddit.com: HTTPError: HTTP Error 403: Blocked"
+ },
+ "ObsidianMD": {
+  "sub": "ObsidianMD",
+  "ok": false,
+  "entries": [],
+  "err": "old.reddit.com: HTTPError: HTTP Error 403: Blocked"
+ },
+ "smallbusiness": {
+  "sub": "smallbusiness",
+  "ok": false,
+  "entries": [],
+  "err": "old.reddit.com: HTTPError: HTTP Error 403: Blocked"
+ },
+ "gettingthingsdone": {
+  "sub": "gettingthingsdone",
+  "ok": false,
+  "entries": [],
+  "err": "old.reddit.com: HTTPError: HTTP Error 403: Blocked"
+ }
+}
